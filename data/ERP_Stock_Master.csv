@@ -1,0 +1,601 @@
+SKU_ID,Product_Name,Category,Warehouse,Unit_Cost_INR,Selling_Price_INR,Current_Stock_Units,Daily_Avg_Sales,Lead_Time_Days,Days_Since_Last_Sale
+SKU-1001,Packaged Item 1001,Packaged Snacks,wh-pune,393.13,515.88,137,31.4,5,4
+SKU-1002,Home Item 1002,Home Staples,WH-Pune,115.66,162.05,17,1.3,5,5
+SKU-1003,Personal Item 1003,Personal Care,WH-Pune,80.13,111.16,210,17.3,14,7
+SKU-1004,Dairy Item 1004,Dairy & Chilled,WH-Pune,498.13,614.24,66,6.3,21,0
+SKU-1005,Beverages Item 1005,Beverages,WH-Pune,41.02,50.54,47,12.8,7,1
+SKU-1006,Beverages Item 1006,Beverages, WH-Mumbai ,23.36,38.21,132,3.6,14,7
+SKU-1007,Beverages Item 1007,Beverages,WH-Pune,169.02,229.28,0,2.1,5,1
+SKU-1008,Home Item 1008,Home Staples,wh-mumbai,83.38,123.32,29,2.1,7,0
+SKU-1009,Dairy Item 1009,Dairy & Chilled,WH-Mumbai,56.49,77.36,17,0.9,5,1
+SKU-1010,Personal Item 1010,Personal Care,WH-Nashik,206.7,349.39,28,2.5,7,6
+SKU-1011,Beverages Item 1011,Beverages, WH-Pune ,145.89,196.9,526,13.1,21,3
+SKU-1012,Home Item 1012,Home Staples,WH-Nashik,79.59,114.2,2732,25.6,7,1
+SKU-1013,Personal Item 1013,Personal Care,WH-Mumbai,46.51,77.04,34,20.2,5,4
+SKU-1014,Beverages Item 1014,Beverages,WH-Pune,233.77,383.61,116,13.9,7,3
+SKU-1015,Beverages Item 1015,Beverages,wh-nagpur,197.88,259.83,0,1.4,3,6
+SKU-1016,Beverages Item 1016,Beverages, WH-Nagpur ,112.8,182.89,0,4.1,14,7
+SKU-1017,Packaged Item 1017,Packaged Snacks,WH-Pune,485.4,703.39,13,0.0,7,82
+SKU-1018,Dairy Item 1018,Dairy & Chilled,WH-Pune,54.46,79.59,67,3.5,7,7
+SKU-1019,Packaged Item 1019,Packaged Snacks,WH-Nashik,38.7,49.8,1026,8.7,7,1
+SKU-1020,Packaged Item 1020,Packaged Snacks,WH-Nashik,72.32,91.14,145,9.2,7,1
+SKU-1021,Dairy Item 1021,Dairy & Chilled, WH-Pune ,117.43,186.01,333,0.0,3,128
+SKU-1022,Beverages Item 1022,Beverages,wh-pune,145.84,214.13,0,5.2,10,6
+SKU-1023,Packaged Item 1023,Packaged Snacks,WH-Mumbai,101.4,145.86,31,21.2,5,4
+SKU-1024,Packaged Item 1024,Packaged Snacks,WH-Mumbai,158.23,250.76,0,18.7,10,5
+SKU-1025,Packaged Item 1025,Packaged Snacks,WH-Mumbai,47.53,76.18,44,4.4,14,6
+SKU-1026,Personal Item 1026,Personal Care, WH-Mumbai ,358.82,466.27,1058,29.4,14,0
+SKU-1027,Beverages Item 1027,Beverages,WH-Mumbai,114.25,174.24,692,36.6,7,0
+SKU-1028,Dairy Item 1028,Dairy & Chilled,WH-Nashik,280.89,361.7,0,4.7,7,0
+SKU-1029,Dairy Item 1029,Dairy & Chilled,wh-pune,157.13,250.73,262,0.0,3,118
+SKU-1030,Beverages Item 1030,Beverages,WH-Pune,171.15,265.02,1397,8.5,10,0
+SKU-1031,Dairy Item 1031,Dairy & Chilled, WH-Nashik ,186.29,316.38,413,34.0,5,6
+SKU-1032,Beverages Item 1032,Beverages,WH-Nagpur,170.0,213.26,0,25.1,7,0
+SKU-1033,Beverages Item 1033,Beverages,WH-Mumbai,196.77,245.67,6,1.3,5,2
+SKU-1034,Home Item 1034,Home Staples,WH-Mumbai,329.27,448.17,10,6.0,3,0
+SKU-1035,Home Item 1035,Home Staples,WH-Pune,140.81,190.21,29,9.7,7,1
+SKU-1036,Personal Item 1036,Personal Care,wh-mumbai,206.8,277.83,56,8.4,3,5
+SKU-1037,Packaged Item 1037,Packaged Snacks,WH-Mumbai,113.6,190.07,6,2.6,10,4
+SKU-1038,Beverages Item 1038,Beverages,WH-Pune,357.84,481.21,309,23.5,5,3
+SKU-1039,Personal Item 1039,Personal Care,WH-Pune,73.16,99.2,357,0.0,3,109
+SKU-1040,Packaged Item 1040,Packaged Snacks,WH-Mumbai,469.05,750.34,209,21.8,7,2
+SKU-1041,Beverages Item 1041,Beverages, WH-Pune ,117.91,170.36,259,0.0,3,155
+SKU-1042,Packaged Item 1042,Packaged Snacks,WH-Pune,41.55,66.83,63,16.6,5,6
+SKU-1043,Beverages Item 1043,Beverages,wh-pune,133.76,167.56,32,0.0,10,122
+SKU-1044,Home Item 1044,Home Staples,WH-Pune,72.91,106.72,8,0.0,3,192
+SKU-1045,Packaged Item 1045,Packaged Snacks,WH-Pune,228.26,282.31,0,2.1,14,1
+SKU-1046,Personal Item 1046,Personal Care, WH-Nagpur ,74.48,93.2,0,13.4,3,6
+SKU-1047,Packaged Item 1047,Packaged Snacks,WH-Mumbai,86.95,145.49,23,2.4,5,5
+SKU-1048,Dairy Item 1048,Dairy & Chilled,WH-Nashik,29.45,37.98,364,14.2,10,5
+SKU-1049,Dairy Item 1049,Dairy & Chilled,WH-Nashik,86.55,128.63,27,3.1,5,0
+SKU-1050,Beverages Item 1050,Beverages,wh-mumbai,19.73,28.13,11,1.5,3,6
+SKU-1051,Home Item 1051,Home Staples, WH-Pune ,37.04,51.62,14,2.2,5,7
+SKU-1052,Personal Item 1052,Personal Care,WH-Mumbai,214.93,358.92,0,0.0,5,159
+SKU-1053,Home Item 1053,Home Staples,WH-Mumbai,219.06,269.64,519,15.2,14,0
+SKU-1054,Home Item 1054,Home Staples,WH-Nashik,167.18,259.45,62,15.8,5,0
+SKU-1055,Dairy Item 1055,Dairy & Chilled,WH-Mumbai,58.84,100.13,28,8.7,10,7
+SKU-1056,Home Item 1056,Home Staples, WH-Pune ,117.24,175.87,271,0.0,14,189
+SKU-1057,Beverages Item 1057,Beverages,wh-pune,121.18,204.6,26,1.0,7,5
+SKU-1058,Beverages Item 1058,Beverages,WH-Mumbai,50.97,63.52,50,0.2,14,0
+SKU-1059,Beverages Item 1059,Beverages,WH-Mumbai,375.23,536.35,27,2.2,5,2
+SKU-1060,Packaged Item 1060,Packaged Snacks,WH-Mumbai,234.63,316.77,776,26.6,21,2
+SKU-1061,Packaged Item 1061,Packaged Snacks, WH-Mumbai ,102.95,163.22,2,3.3,3,5
+SKU-1062,Packaged Item 1062,Packaged Snacks,WH-Nagpur,123.99,212.1,20,5.2,10,2
+SKU-1063,Personal Item 1063,Personal Care,WH-Mumbai,142.07,191.55,5,1.3,7,7
+SKU-1064,Packaged Item 1064,Packaged Snacks,wh-pune,26.28,40.66,498,3.0,5,4
+SKU-1065,Packaged Item 1065,Packaged Snacks,WH-Pune,100.95,133.16,156,8.8,7,1
+SKU-1066,Dairy Item 1066,Dairy & Chilled, WH-Pune ,72.86,109.48,260,11.2,10,3
+SKU-1067,Beverages Item 1067,Beverages,WH-Pune,57.33,83.24,27,3.4,3,0
+SKU-1068,Personal Item 1068,Personal Care,WH-Pune,98.41,167.89,247,0.7,5,3
+SKU-1069,Beverages Item 1069,Beverages,WH-Pune,467.9,713.2,0,6.0,10,1
+SKU-1070,Home Item 1070,Home Staples,WH-Pune,196.49,274.06,54,3.2,10,1
+SKU-1071,Personal Item 1071,Personal Care,wh-pune,79.17,101.1,102,3.0,21,7
+SKU-1072,Beverages Item 1072,Beverages,WH-Nagpur,186.69,241.88,6219,38.6,10,4
+SKU-1073,Beverages Item 1073,Beverages,WH-Pune,347.07,462.53,443,0.0,21,175
+SKU-1074,Personal Item 1074,Personal Care,WH-Mumbai,243.1,327.09,25,9.8,10,2
+SKU-1075,Personal Item 1075,Personal Care,WH-Mumbai,127.07,209.07,931,6.4,5,7
+SKU-1076,Personal Item 1076,Personal Care, WH-Nagpur ,74.8,112.25,259,0.0,3,163
+SKU-1077,Personal Item 1077,Personal Care,WH-Pune,205.13,303.94,25,9.3,10,4
+SKU-1078,Beverages Item 1078,Beverages,wh-mumbai,163.22,208.49,246,14.3,7,4
+SKU-1079,Packaged Item 1079,Packaged Snacks,WH-Nagpur,237.79,392.37,108,14.5,3,5
+SKU-1080,Beverages Item 1080,Beverages,WH-Nagpur,195.66,309.42,595,0.0,5,89
+SKU-1081,Home Item 1081,Home Staples, WH-Nashik ,266.98,334.75,56,8.3,21,0
+SKU-1082,Dairy Item 1082,Dairy & Chilled,WH-Pune,81.33,128.01,1038,6.4,7,7
+SKU-1083,Packaged Item 1083,Packaged Snacks,WH-Pune,326.37,486.87,401,24.5,7,6
+SKU-1084,Beverages Item 1084,Beverages,WH-Nashik,140.92,177.68,221,12.0,7,7
+SKU-1085,Packaged Item 1085,Packaged Snacks,wh-nagpur,576.19,834.99,97,9.1,5,2
+SKU-1086,Packaged Item 1086,Packaged Snacks, WH-Mumbai ,72.47,105.98,10,1.5,5,1
+SKU-1087,Personal Item 1087,Personal Care,WH-Mumbai,446.74,582.05,1193,11.2,5,7
+SKU-1088,Dairy Item 1088,Dairy & Chilled,WH-Pune,140.95,238.61,245,1.5,3,7
+SKU-1089,Home Item 1089,Home Staples,WH-Nashik,74.55,122.63,551,4.9,10,5
+SKU-1090,Packaged Item 1090,Packaged Snacks,WH-Pune,84.53,131.4,0,1.8,7,3
+SKU-1091,Beverages Item 1091,Beverages, WH-Pune ,95.56,138.67,340,14.1,14,2
+SKU-1092,Personal Item 1092,Personal Care,wh-mumbai,167.02,238.15,21,2.8,14,0
+SKU-1093,Personal Item 1093,Personal Care,WH-Mumbai,179.85,277.96,37,6.0,5,4
+SKU-1094,Dairy Item 1094,Dairy & Chilled,WH-Pune,79.02,117.95,433,27.1,10,1
+SKU-1095,Personal Item 1095,Personal Care,WH-Pune,119.31,149.27,35,2.7,7,2
+SKU-1096,Packaged Item 1096,Packaged Snacks, WH-Mumbai ,605.89,894.45,196,8.5,14,3
+SKU-1097,Dairy Item 1097,Dairy & Chilled,WH-Pune,443.93,720.59,388,0.0,5,154
+SKU-1098,Packaged Item 1098,Packaged Snacks,WH-Mumbai,168.55,244.33,10,0.2,10,0
+SKU-1099,Beverages Item 1099,Beverages,wh-pune,125.02,155.77,330,18.9,7,7
+SKU-1100,Beverages Item 1100,Beverages,WH-Mumbai,132.96,214.48,12,0.9,5,0
+SKU-1101,Beverages Item 1101,Beverages, WH-Mumbai ,192.51,254.24,17,7.7,3,5
+SKU-1102,Dairy Item 1102,Dairy & Chilled,WH-Pune,56.42,76.13,46,9.9,10,7
+SKU-1103,Packaged Item 1103,Packaged Snacks,WH-Pune,100.18,130.47,332,0.0,10,208
+SKU-1104,Dairy Item 1104,Dairy & Chilled,WH-Pune,34.76,48.15,2205,14.0,5,3
+SKU-1105,Home Item 1105,Home Staples,WH-Pune,163.93,262.02,478,3.5,7,0
+SKU-1106,Beverages Item 1106,Beverages,wh-nagpur,197.43,292.14,315,0.0,5,67
+SKU-1107,Packaged Item 1107,Packaged Snacks,WH-Pune,84.57,111.84,68,15.4,10,0
+SKU-1108,Personal Item 1108,Personal Care,WH-Nashik,395.63,656.32,123,9.2,5,3
+SKU-1109,Beverages Item 1109,Beverages,WH-Pune,48.46,80.43,56,0.0,14,77
+SKU-1110,Beverages Item 1110,Beverages,WH-Nashik,40.52,67.07,207,20.7,5,4
+SKU-1111,Packaged Item 1111,Packaged Snacks, WH-Nashik ,143.79,192.59,191,22.2,5,5
+SKU-1112,Beverages Item 1112,Beverages,WH-Mumbai,266.49,385.24,57,8.0,3,2
+SKU-1113,Home Item 1113,Home Staples,wh-mumbai,429.64,735.76,18,4.9,3,3
+SKU-1114,Personal Item 1114,Personal Care,WH-Mumbai,86.13,138.33,257,18.8,7,5
+SKU-1115,Dairy Item 1115,Dairy & Chilled,WH-Pune,272.87,336.61,15,7.2,5,6
+SKU-1116,Home Item 1116,Home Staples, WH-Nagpur ,118.05,147.87,89,2.4,14,0
+SKU-1117,Personal Item 1117,Personal Care,WH-Nashik,106.75,155.0,84,23.2,3,6
+SKU-1118,Beverages Item 1118,Beverages,WH-Nagpur,235.74,394.77,267,25.7,5,0
+SKU-1119,Home Item 1119,Home Staples,WH-Pune,198.19,295.17,26,7.5,5,4
+SKU-1120,Dairy Item 1120,Dairy & Chilled,wh-nashik,37.25,54.72,211,0.9,3,5
+SKU-1121,Personal Item 1121,Personal Care, WH-Nagpur ,367.75,468.05,0,5.9,3,4
+SKU-1122,Home Item 1122,Home Staples,WH-Pune,342.09,529.69,182,19.5,7,1
+SKU-1123,Packaged Item 1123,Packaged Snacks,WH-Pune,76.01,123.98,5209,27.8,7,6
+SKU-1124,Beverages Item 1124,Beverages,WH-Nashik,163.51,230.58,38,2.7,7,6
+SKU-1125,Beverages Item 1125,Beverages,WH-Mumbai,176.01,282.99,22,0.8,7,4
+SKU-1126,Packaged Item 1126,Packaged Snacks, WH-Nashik ,147.75,251.51,278,25.2,7,1
+SKU-1127,Personal Item 1127,Personal Care,wh-pune,80.42,106.31,34,5.9,3,0
+SKU-1128,Home Item 1128,Home Staples,WH-Nashik,73.43,108.8,1276,9.4,7,5
+SKU-1129,Beverages Item 1129,Beverages,WH-Pune,119.2,162.54,1144,41.3,21,1
+SKU-1130,Dairy Item 1130,Dairy & Chilled,WH-Pune,292.82,473.32,14,0.8,7,5
+SKU-1131,Packaged Item 1131,Packaged Snacks, WH-Pune ,182.67,275.61,317,12.5,10,6
+SKU-1132,Beverages Item 1132,Beverages,WH-Nashik,92.02,141.46,2,0.9,5,5
+SKU-1133,Beverages Item 1133,Beverages,WH-Nashik,216.76,350.93,84,5.6,10,6
+SKU-1134,Packaged Item 1134,Packaged Snacks,wh-mumbai,14.35,20.35,391,19.5,10,1
+SKU-1135,Home Item 1135,Home Staples,WH-Mumbai,287.6,482.46,115,6.8,7,6
+SKU-1136,Packaged Item 1136,Packaged Snacks, WH-Nagpur ,32.96,49.0,1923,70.5,21,7
+SKU-1137,Dairy Item 1137,Dairy & Chilled,WH-Mumbai,92.59,120.27,62,9.8,3,2
+SKU-1138,Personal Item 1138,Personal Care,WH-Nashik,52.47,82.27,0,4.6,3,6
+SKU-1139,Packaged Item 1139,Packaged Snacks,WH-Mumbai,46.02,74.4,41,3.0,10,4
+SKU-1140,Home Item 1140,Home Staples,WH-Mumbai,290.21,400.02,91,5.2,14,1
+SKU-1141,Home Item 1141,Home Staples,wh-mumbai,85.56,141.05,21,5.6,3,7
+SKU-1142,Packaged Item 1142,Packaged Snacks,WH-Pune,157.57,263.63,0,0.9,5,0
+SKU-1143,Packaged Item 1143,Packaged Snacks,WH-Nashik,117.31,159.36,41,5.5,3,5
+SKU-1144,Packaged Item 1144,Packaged Snacks,WH-Mumbai,173.78,297.47,556,0.0,5,144
+SKU-1145,Packaged Item 1145,Packaged Snacks,WH-Pune,128.72,166.09,10,0.0,10,166
+SKU-1146,Beverages Item 1146,Beverages, WH-Nagpur ,46.42,61.32,186,12.8,7,7
+SKU-1147,Dairy Item 1147,Dairy & Chilled,WH-Mumbai,256.52,336.58,6,0.0,5,181
+SKU-1148,Dairy Item 1148,Dairy & Chilled,wh-mumbai,83.9,139.86,12,0.1,5,7
+SKU-1149,Beverages Item 1149,Beverages,WH-Nagpur,37.81,58.5,11,2.9,3,7
+SKU-1150,Packaged Item 1150,Packaged Snacks,WH-Mumbai,88.14,114.23,118,13.0,5,4
+SKU-1151,Home Item 1151,Home Staples, WH-Pune ,374.49,539.33,120,7.9,7,6
+SKU-1152,Beverages Item 1152,Beverages,WH-Nagpur,229.91,351.22,265,0.1,21,5
+SKU-1153,Beverages Item 1153,Beverages,WH-Mumbai,93.55,118.04,121,19.6,14,2
+SKU-1154,Packaged Item 1154,Packaged Snacks,WH-Pune,93.51,155.34,0,17.8,3,0
+SKU-1155,Home Item 1155,Home Staples,wh-pune,95.47,154.83,1492,9.5,14,2
+SKU-1156,Beverages Item 1156,Beverages, WH-Nashik ,576.84,849.46,26,0.8,10,7
+SKU-1157,Personal Item 1157,Personal Care,WH-Mumbai,161.81,275.65,2688,17.5,10,3
+SKU-1158,Personal Item 1158,Personal Care,WH-Mumbai,167.76,239.71,192,10.5,7,1
+SKU-1159,Beverages Item 1159,Beverages,WH-Nagpur,263.15,450.53,2140,18.3,5,5
+SKU-1160,Personal Item 1160,Personal Care,WH-Nashik,145.34,225.85,13,0.0,5,122
+SKU-1161,Packaged Item 1161,Packaged Snacks, WH-Pune ,100.05,153.81,3692,19.5,3,4
+SKU-1162,Dairy Item 1162,Dairy & Chilled,wh-pune,104.87,136.64,1562,8.8,5,1
+SKU-1163,Dairy Item 1163,Dairy & Chilled,WH-Pune,115.16,191.28,18,1.8,5,0
+SKU-1164,Dairy Item 1164,Dairy & Chilled,WH-Nashik,118.17,169.43,52,13.3,7,3
+SKU-1165,Beverages Item 1165,Beverages,WH-Pune,209.71,272.86,192,11.6,10,2
+SKU-1166,Personal Item 1166,Personal Care, WH-Mumbai ,126.34,154.93,64,16.3,7,7
+SKU-1167,Packaged Item 1167,Packaged Snacks,WH-Nashik,210.5,315.72,5,2.2,3,7
+SKU-1168,Beverages Item 1168,Beverages,WH-Nagpur,114.37,169.69,125,2.6,21,3
+SKU-1169,Beverages Item 1169,Beverages,wh-pune,128.89,203.6,926,26.5,21,5
+SKU-1170,Dairy Item 1170,Dairy & Chilled,WH-Nashik,27.15,45.21,252,16.6,10,1
+SKU-1171,Personal Item 1171,Personal Care, WH-Pune ,241.59,304.33,978,28.7,21,5
+SKU-1172,Beverages Item 1172,Beverages,WH-Nashik,157.57,249.87,176,17.1,7,2
+SKU-1173,Dairy Item 1173,Dairy & Chilled,WH-Pune,256.85,337.43,61,10.9,21,5
+SKU-1174,Beverages Item 1174,Beverages,WH-Mumbai,13.84,22.82,18,12.7,3,4
+SKU-1175,Dairy Item 1175,Dairy & Chilled,WH-Nashik,581.89,948.21,36,26.4,5,3
+SKU-1176,Beverages Item 1176,Beverages,wh-pune,109.43,163.09,76,10.4,5,2
+SKU-1177,Personal Item 1177,Personal Care,WH-Pune,278.98,439.43,34,12.0,5,2
+SKU-1178,Packaged Item 1178,Packaged Snacks,WH-Nashik,55.71,76.72,8,2.0,3,6
+SKU-1179,Home Item 1179,Home Staples,WH-Nashik,192.4,280.05,70,7.7,7,2
+SKU-1180,Beverages Item 1180,Beverages,WH-Mumbai,55.14,89.92,187,0.0,10,66
+SKU-1181,Packaged Item 1181,Packaged Snacks, WH-Nashik ,76.11,110.33,0,3.8,7,0
+SKU-1182,Beverages Item 1182,Beverages,WH-Mumbai,510.57,714.24,12,2.7,3,7
+SKU-1183,Home Item 1183,Home Staples,wh-pune,105.32,154.52,127,4.5,14,6
+SKU-1184,Home Item 1184,Home Staples,WH-Pune,143.03,233.73,345,3.3,7,3
+SKU-1185,Packaged Item 1185,Packaged Snacks,WH-Pune,233.35,323.8,249,0.0,5,129
+SKU-1186,Personal Item 1186,Personal Care, WH-Nagpur ,176.22,230.3,0,6.6,10,6
+SKU-1187,Personal Item 1187,Personal Care,WH-Mumbai,136.02,214.37,119,28.6,5,2
+SKU-1188,Dairy Item 1188,Dairy & Chilled,WH-Mumbai,159.77,260.9,1407,8.5,5,3
+SKU-1189,Dairy Item 1189,Dairy & Chilled,WH-Mumbai,736.98,936.2,71,2.5,14,6
+SKU-1190,Beverages Item 1190,Beverages,wh-nagpur,116.37,155.93,19,1.0,5,6
+SKU-1191,Beverages Item 1191,Beverages, WH-Pune ,141.29,182.4,231,14.3,7,2
+SKU-1192,Home Item 1192,Home Staples,WH-Mumbai,267.2,372.47,98,5.8,14,4
+SKU-1193,Home Item 1193,Home Staples,WH-Mumbai,278.42,402.37,198,0.0,10,139
+SKU-1194,Dairy Item 1194,Dairy & Chilled,WH-Mumbai,295.97,471.9,167,0.0,3,109
+SKU-1195,Packaged Item 1195,Packaged Snacks,WH-Pune,196.18,303.21,100,19.1,3,4
+SKU-1196,Packaged Item 1196,Packaged Snacks, WH-Nagpur ,51.56,78.91,14,3.8,3,1
+SKU-1197,Personal Item 1197,Personal Care,wh-nagpur,413.67,577.56,248,0.0,7,99
+SKU-1198,Home Item 1198,Home Staples,WH-Mumbai,51.43,84.38,0,3.7,7,1
+SKU-1199,Home Item 1199,Home Staples,WH-Nashik,152.47,221.94,3,0.0,3,92
+SKU-1200,Personal Item 1200,Personal Care,WH-Nagpur,69.01,117.98,1334,12.1,21,1
+SKU-1201,Dairy Item 1201,Dairy & Chilled, WH-Nashik ,115.8,177.99,18,4.7,7,3
+SKU-1202,Beverages Item 1202,Beverages,WH-Pune,155.49,199.51,2,0.0,5,208
+SKU-1203,Beverages Item 1203,Beverages,WH-Mumbai,154.63,240.93,12,2.5,7,3
+SKU-1204,Home Item 1204,Home Staples,wh-mumbai,166.74,230.53,1715,14.2,10,3
+SKU-1205,Dairy Item 1205,Dairy & Chilled,WH-Mumbai,407.6,637.15,15,3.0,3,5
+SKU-1206,Beverages Item 1206,Beverages, WH-Nashik ,170.74,214.25,139,10.9,5,1
+SKU-1207,Beverages Item 1207,Beverages,WH-Nagpur,101.18,132.29,27,3.7,14,5
+SKU-1208,Personal Item 1208,Personal Care,WH-Nagpur,250.4,412.63,2062,13.0,7,6
+SKU-1209,Beverages Item 1209,Beverages,WH-Mumbai,296.52,395.44,2691,20.2,7,2
+SKU-1210,Beverages Item 1210,Beverages,WH-Pune,48.39,79.29,212,18.1,7,1
+SKU-1211,Dairy Item 1211,Dairy & Chilled,wh-nagpur,190.2,258.6,113,17.2,3,2
+SKU-1212,Personal Item 1212,Personal Care,WH-Nashik,205.59,316.9,3,2.5,5,2
+SKU-1213,Personal Item 1213,Personal Care,WH-Pune,97.21,152.34,90,0.0,7,167
+SKU-1214,Beverages Item 1214,Beverages,WH-Nagpur,340.97,503.38,166,14.4,5,7
+SKU-1215,Personal Item 1215,Personal Care,WH-Nagpur,108.58,149.04,1015,5.5,3,1
+SKU-1216,Beverages Item 1216,Beverages, WH-Mumbai ,133.51,177.08,265,6.8,14,2
+SKU-1217,Packaged Item 1217,Packaged Snacks,WH-Mumbai,106.72,131.97,206,0.4,21,7
+SKU-1218,Personal Item 1218,Personal Care,wh-mumbai,122.94,168.67,428,3.6,10,4
+SKU-1219,Dairy Item 1219,Dairy & Chilled,WH-Pune,53.4,82.59,40,0.4,14,2
+SKU-1220,Personal Item 1220,Personal Care,WH-Pune,41.26,69.69,566,0.0,5,90
+SKU-1221,Personal Item 1221,Personal Care, WH-Nashik ,401.77,665.17,106,3.3,21,1
+SKU-1222,Dairy Item 1222,Dairy & Chilled,WH-Pune,64.38,103.2,14,9.8,5,6
+SKU-1223,Beverages Item 1223,Beverages,WH-Pune,57.77,93.25,48,0.5,21,5
+SKU-1224,Packaged Item 1224,Packaged Snacks,WH-Mumbai,24.17,37.52,673,13.2,21,1
+SKU-1225,Packaged Item 1225,Packaged Snacks,wh-mumbai,75.25,101.6,88,4.7,10,5
+SKU-1226,Beverages Item 1226,Beverages, WH-Nagpur ,45.05,75.4,342,27.4,21,5
+SKU-1227,Home Item 1227,Home Staples,WH-Pune,416.34,647.56,227,26.3,7,1
+SKU-1228,Packaged Item 1228,Packaged Snacks,WH-Pune,259.14,388.77,9,0.0,5,96
+SKU-1229,Home Item 1229,Home Staples,WH-Nashik,72.52,92.5,370,27.7,7,0
+SKU-1230,Dairy Item 1230,Dairy & Chilled,WH-Mumbai,658.08,949.96,1170,66.7,7,2
+SKU-1231,Personal Item 1231,Personal Care, WH-Pune ,253.74,367.97,3743,20.9,3,2
+SKU-1232,Dairy Item 1232,Dairy & Chilled,wh-mumbai,95.24,157.36,40,22.4,7,6
+SKU-1233,Dairy Item 1233,Dairy & Chilled,WH-Pune,18.64,27.84,147,3.4,21,3
+SKU-1234,Packaged Item 1234,Packaged Snacks,WH-Pune,677.36,955.21,137,10.3,5,3
+SKU-1235,Beverages Item 1235,Beverages,WH-Mumbai,42.85,73.2,7,0.8,10,2
+SKU-1236,Personal Item 1236,Personal Care, WH-Mumbai ,35.37,45.11,260,1.2,14,4
+SKU-1237,Packaged Item 1237,Packaged Snacks,WH-Nagpur,261.63,374.46,8799,81.7,21,6
+SKU-1238,Beverages Item 1238,Beverages,WH-Mumbai,757.34,939.87,266,4.7,21,5
+SKU-1239,Dairy Item 1239,Dairy & Chilled,wh-mumbai,343.16,545.61,2745,16.5,7,7
+SKU-1240,Beverages Item 1240,Beverages,WH-Mumbai,185.48,311.43,3633,19.7,21,3
+SKU-1241,Home Item 1241,Home Staples, WH-Pune ,189.82,258.16,3727,23.4,10,2
+SKU-1242,Home Item 1242,Home Staples,WH-Nashik,230.46,380.07,164,72.5,5,6
+SKU-1243,Home Item 1243,Home Staples,WH-Pune,214.69,293.29,121,0.0,7,192
+SKU-1244,Packaged Item 1244,Packaged Snacks,WH-Nagpur,150.04,251.37,28,0.0,10,115
+SKU-1245,Beverages Item 1245,Beverages,WH-Pune,131.39,209.83,16,0.0,5,86
+SKU-1246,Home Item 1246,Home Staples,wh-mumbai,115.94,188.11,0,1.7,7,2
+SKU-1247,Packaged Item 1247,Packaged Snacks,WH-Pune,69.03,84.84,23,0.3,10,6
+SKU-1248,Home Item 1248,Home Staples,WH-Nagpur,98.44,167.49,17,5.4,5,2
+SKU-1249,Home Item 1249,Home Staples,WH-Mumbai,34.13,54.04,109,18.4,7,7
+SKU-1250,Home Item 1250,Home Staples,WH-Mumbai,112.87,154.9,279,10.0,10,5
+SKU-1251,Packaged Item 1251,Packaged Snacks, WH-Pune ,57.89,94.63,441,4.5,7,4
+SKU-1252,Packaged Item 1252,Packaged Snacks,WH-Nashik,53.11,72.27,1490,12.7,3,3
+SKU-1253,Home Item 1253,Home Staples,wh-pune,139.06,230.34,16,3.2,3,3
+SKU-1254,Packaged Item 1254,Packaged Snacks,WH-Nagpur,345.16,440.52,199,0.2,5,3
+SKU-1255,Beverages Item 1255,Beverages,WH-Pune,241.95,380.31,2041,17.3,21,7
+SKU-1256,Dairy Item 1256,Dairy & Chilled, WH-Pune ,37.42,55.77,1337,11.7,5,1
+SKU-1257,Home Item 1257,Home Staples,WH-Pune,57.85,73.37,104,17.2,7,6
+SKU-1258,Personal Item 1258,Personal Care,WH-Mumbai,246.06,329.95,20,0.5,5,4
+SKU-1259,Dairy Item 1259,Dairy & Chilled,WH-Mumbai,58.16,71.32,360,0.0,5,167
+SKU-1260,Beverages Item 1260,Beverages,wh-pune,102.67,149.32,300,11.6,14,3
+SKU-1261,Dairy Item 1261,Dairy & Chilled, WH-Nashik ,183.56,251.59,156,9.9,10,3
+SKU-1262,Home Item 1262,Home Staples,WH-Mumbai,58.78,89.3,78,11.8,3,5
+SKU-1263,Beverages Item 1263,Beverages,WH-Mumbai,131.5,179.97,373,24.0,7,7
+SKU-1264,Dairy Item 1264,Dairy & Chilled,WH-Mumbai,44.68,61.21,81,10.6,3,0
+SKU-1265,Home Item 1265,Home Staples,WH-Mumbai,77.4,123.19,52,10.4,7,0
+SKU-1266,Personal Item 1266,Personal Care, WH-Mumbai ,154.44,192.13,1160,56.1,10,2
+SKU-1267,Personal Item 1267,Personal Care,wh-pune,36.79,61.49,2670,17.0,3,2
+SKU-1268,Personal Item 1268,Personal Care,WH-Pune,169.08,278.33,847,7.0,5,4
+SKU-1269,Packaged Item 1269,Packaged Snacks,WH-Nagpur,119.73,186.05,45,14.7,5,4
+SKU-1270,Packaged Item 1270,Packaged Snacks,WH-Nagpur,183.9,278.9,504,0.0,14,165
+SKU-1271,Personal Item 1271,Personal Care, WH-Mumbai ,143.73,239.48,92,3.1,21,1
+SKU-1272,Personal Item 1272,Personal Care,WH-Pune,338.02,443.71,51,10.9,3,0
+SKU-1273,Home Item 1273,Home Staples,WH-Mumbai,133.48,168.12,3877,31.6,10,7
+SKU-1274,Home Item 1274,Home Staples,wh-mumbai,88.05,117.97,5813,31.8,5,2
+SKU-1275,Dairy Item 1275,Dairy & Chilled,WH-Pune,133.18,215.39,148,0.0,5,163
+SKU-1276,Dairy Item 1276,Dairy & Chilled, WH-Pune ,182.63,225.97,149,9.0,10,7
+SKU-1277,Personal Item 1277,Personal Care,WH-Nashik,126.05,190.51,377,2.9,14,0
+SKU-1278,Dairy Item 1278,Dairy & Chilled,WH-Nashik,125.27,215.18,909,65.2,21,2
+SKU-1279,Personal Item 1279,Personal Care,WH-Pune,71.77,118.27,462,47.6,7,6
+SKU-1280,Personal Item 1280,Personal Care,WH-Pune,73.91,109.44,2338,12.6,5,1
+SKU-1281,Home Item 1281,Home Staples,wh-pune,42.44,53.13,506,19.6,10,5
+SKU-1282,Packaged Item 1282,Packaged Snacks,WH-Nashik,451.32,738.22,45,15.1,5,5
+SKU-1283,Packaged Item 1283,Packaged Snacks,WH-Pune,47.8,72.63,1717,10.8,7,5
+SKU-1284,Beverages Item 1284,Beverages,WH-Pune,72.26,92.31,1,0.7,5,2
+SKU-1285,Dairy Item 1285,Dairy & Chilled,WH-Nashik,70.89,89.81,0,7.3,10,3
+SKU-1286,Beverages Item 1286,Beverages, WH-Pune ,237.74,398.17,117,13.5,5,3
+SKU-1287,Packaged Item 1287,Packaged Snacks,WH-Nashik,97.4,151.42,168,13.6,5,3
+SKU-1288,Dairy Item 1288,Dairy & Chilled,wh-pune,309.76,506.35,573,5.6,14,4
+SKU-1289,Packaged Item 1289,Packaged Snacks,WH-Pune,73.32,121.67,168,34.1,3,1
+SKU-1290,Dairy Item 1290,Dairy & Chilled,WH-Pune,149.79,225.57,6,0.0,7,145
+SKU-1291,Beverages Item 1291,Beverages, WH-Nashik ,64.94,96.03,990,8.3,5,6
+SKU-1292,Beverages Item 1292,Beverages,WH-Nagpur,607.2,871.46,12,0.0,3,96
+SKU-1293,Personal Item 1293,Personal Care,WH-Nashik,49.86,68.73,12,14.3,3,4
+SKU-1294,Packaged Item 1294,Packaged Snacks,WH-Mumbai,153.3,220.34,155,12.6,5,0
+SKU-1295,Beverages Item 1295,Beverages,wh-nashik,195.46,314.09,109,3.9,14,7
+SKU-1296,Dairy Item 1296,Dairy & Chilled, WH-Pune ,165.73,252.07,24,2.0,5,6
+SKU-1297,Personal Item 1297,Personal Care,WH-Pune,105.75,176.21,431,12.1,21,5
+SKU-1298,Beverages Item 1298,Beverages,WH-Nagpur,110.24,158.93,1582,11.0,7,3
+SKU-1299,Dairy Item 1299,Dairy & Chilled,WH-Pune,125.57,191.31,423,2.4,7,5
+SKU-1300,Beverages Item 1300,Beverages,WH-Pune,108.83,167.13,200,14.7,7,3
+SKU-1301,Beverages Item 1301,Beverages, WH-Pune ,250.36,379.51,23,7.3,7,5
+SKU-1302,Dairy Item 1302,Dairy & Chilled,wh-pune,637.72,1002.06,1926,13.2,10,0
+SKU-1303,Dairy Item 1303,Dairy & Chilled,WH-Pune,79.99,107.08,255,21.8,5,7
+SKU-1304,Dairy Item 1304,Dairy & Chilled,WH-Mumbai,43.5,64.21,21,2.2,5,5
+SKU-1305,Personal Item 1305,Personal Care,WH-Mumbai,113.73,144.68,56,0.2,14,5
+SKU-1306,Home Item 1306,Home Staples, WH-Nagpur ,841.16,1187.93,2226,18.1,21,2
+SKU-1307,Dairy Item 1307,Dairy & Chilled,WH-Nashik,66.5,97.34,310,11.3,14,7
+SKU-1308,Packaged Item 1308,Packaged Snacks,WH-Pune,415.44,642.32,73,14.4,7,5
+SKU-1309,Personal Item 1309,Personal Care,wh-pune,427.64,724.96,504,21.9,10,2
+SKU-1310,Packaged Item 1310,Packaged Snacks,WH-Mumbai,80.22,121.96,3452,19.5,7,1
+SKU-1311,Packaged Item 1311,Packaged Snacks, WH-Mumbai ,186.18,296.36,0,38.9,7,7
+SKU-1312,Beverages Item 1312,Beverages,WH-Pune,412.11,607.09,582,0.0,5,139
+SKU-1313,Beverages Item 1313,Beverages,WH-Mumbai,91.44,140.55,105,8.0,7,7
+SKU-1314,Home Item 1314,Home Staples,WH-Mumbai,104.3,130.95,42,6.2,5,7
+SKU-1315,Personal Item 1315,Personal Care,WH-Mumbai,78.55,105.82,12,2.0,5,5
+SKU-1316,Personal Item 1316,Personal Care,wh-mumbai,56.77,79.53,101,10.2,14,1
+SKU-1317,Packaged Item 1317,Packaged Snacks,WH-Pune,74.67,108.74,123,0.0,5,170
+SKU-1318,Beverages Item 1318,Beverages,WH-Nagpur,48.52,60.3,139,30.5,3,6
+SKU-1319,Beverages Item 1319,Beverages,WH-Nashik,124.66,160.81,1821,10.5,3,6
+SKU-1320,Packaged Item 1320,Packaged Snacks,WH-Pune,68.21,92.66,65,0.0,21,170
+SKU-1321,Dairy Item 1321,Dairy & Chilled, WH-Nagpur ,144.8,246.99,8,5.3,7,5
+SKU-1322,Personal Item 1322,Personal Care,WH-Mumbai,37.83,52.42,0,0.6,7,5
+SKU-1323,Personal Item 1323,Personal Care,wh-nagpur,155.74,227.54,57,0.4,14,7
+SKU-1324,Packaged Item 1324,Packaged Snacks,WH-Nashik,227.04,299.25,244,0.0,14,121
+SKU-1325,Home Item 1325,Home Staples,WH-Mumbai,27.24,41.55,13,1.1,5,1
+SKU-1326,Personal Item 1326,Personal Care, WH-Pune ,160.86,218.82,224,11.2,10,3
+SKU-1327,Dairy Item 1327,Dairy & Chilled,WH-Pune,305.13,403.84,648,25.5,10,3
+SKU-1328,Dairy Item 1328,Dairy & Chilled,WH-Mumbai,49.05,72.51,576,25.7,10,0
+SKU-1329,Packaged Item 1329,Packaged Snacks,WH-Mumbai,426.0,520.89,140,12.9,5,2
+SKU-1330,Beverages Item 1330,Beverages,wh-pune,166.38,203.62,312,2.8,14,3
+SKU-1331,Packaged Item 1331,Packaged Snacks, WH-Pune ,71.61,95.21,21,0.0,7,108
+SKU-1332,Personal Item 1332,Personal Care,WH-Nashik,116.53,144.31,305,26.1,5,3
+SKU-1333,Beverages Item 1333,Beverages,WH-Nagpur,184.7,235.31,16,2.6,7,6
+SKU-1334,Beverages Item 1334,Beverages,WH-Mumbai,128.64,178.74,379,0.0,3,182
+SKU-1335,Beverages Item 1335,Beverages,WH-Pune,182.01,295.09,4,4.1,3,4
+SKU-1336,Beverages Item 1336,Beverages, WH-Pune ,60.92,91.75,0,19.5,10,1
+SKU-1337,Home Item 1337,Home Staples,wh-pune,137.97,203.69,310,70.7,3,2
+SKU-1338,Personal Item 1338,Personal Care,WH-Nagpur,42.09,57.53,18,0.4,7,5
+SKU-1339,Packaged Item 1339,Packaged Snacks,WH-Pune,111.79,188.46,516,27.3,7,1
+SKU-1340,Beverages Item 1340,Beverages,WH-Mumbai,61.69,87.51,61,11.7,3,2
+SKU-1341,Packaged Item 1341,Packaged Snacks, WH-Pune ,69.99,88.44,8215,43.5,21,3
+SKU-1342,Packaged Item 1342,Packaged Snacks,WH-Mumbai,307.07,469.37,4,0.0,5,94
+SKU-1343,Beverages Item 1343,Beverages,WH-Nashik,275.47,351.75,2531,22.6,5,1
+SKU-1344,Packaged Item 1344,Packaged Snacks,wh-nashik,191.88,267.21,19,0.8,5,3
+SKU-1345,Packaged Item 1345,Packaged Snacks,WH-Pune,53.56,78.93,47,4.9,5,2
+SKU-1346,Dairy Item 1346,Dairy & Chilled, WH-Pune ,95.84,158.82,10,0.8,3,1
+SKU-1347,Dairy Item 1347,Dairy & Chilled,WH-Pune,301.82,442.7,394,44.4,10,5
+SKU-1348,Beverages Item 1348,Beverages,WH-Nagpur,135.14,212.32,2035,20.4,21,1
+SKU-1349,Packaged Item 1349,Packaged Snacks,WH-Nagpur,691.94,1187.65,155,23.0,5,3
+SKU-1350,Dairy Item 1350,Dairy & Chilled,WH-Mumbai,163.2,209.83,785,33.4,10,7
+SKU-1351,Dairy Item 1351,Dairy & Chilled,wh-mumbai,140.34,190.49,24,1.1,10,7
+SKU-1352,Home Item 1352,Home Staples,WH-Nashik,96.37,136.58,164,0.0,14,89
+SKU-1353,Personal Item 1353,Personal Care,WH-Pune,134.31,192.19,25,0.9,7,5
+SKU-1354,Beverages Item 1354,Beverages,WH-Nagpur,108.38,154.5,287,2.8,5,4
+SKU-1355,Beverages Item 1355,Beverages,WH-Mumbai,206.66,345.91,19,3.1,5,4
+SKU-1356,Dairy Item 1356,Dairy & Chilled, WH-Mumbai ,249.02,392.71,0,7.6,10,7
+SKU-1357,Beverages Item 1357,Beverages,WH-Mumbai,67.39,102.7,11,3.8,14,3
+SKU-1358,Dairy Item 1358,Dairy & Chilled,wh-pune,44.77,61.54,11,1.3,5,2
+SKU-1359,Home Item 1359,Home Staples,WH-Pune,30.66,50.03,5,2.2,5,3
+SKU-1360,Dairy Item 1360,Dairy & Chilled,WH-Nashik,177.86,301.92,0,1.9,14,4
+SKU-1361,Packaged Item 1361,Packaged Snacks, WH-Pune ,53.12,86.62,7981,43.4,14,0
+SKU-1362,Dairy Item 1362,Dairy & Chilled,WH-Mumbai,24.18,29.52,2366,17.1,21,0
+SKU-1363,Packaged Item 1363,Packaged Snacks,WH-Pune,162.62,250.14,5050,41.2,10,1
+SKU-1364,Dairy Item 1364,Dairy & Chilled,WH-Mumbai,788.2,981.76,4,0.0,5,141
+SKU-1365,Home Item 1365,Home Staples,wh-pune,120.96,163.15,7,3.9,7,7
+SKU-1366,Packaged Item 1366,Packaged Snacks, WH-Mumbai ,227.89,284.81,0,19.2,10,6
+SKU-1367,Home Item 1367,Home Staples,WH-Nashik,129.2,196.63,30,4.7,3,6
+SKU-1368,Home Item 1368,Home Staples,WH-Pune,112.82,176.37,640,4.3,7,6
+SKU-1369,Beverages Item 1369,Beverages,WH-Mumbai,242.09,309.21,78,3.2,10,1
+SKU-1370,Beverages Item 1370,Beverages,WH-Mumbai,97.74,138.0,6,0.0,5,138
+SKU-1371,Beverages Item 1371,Beverages, WH-Nashik ,148.49,215.03,57,3.6,10,4
+SKU-1372,Beverages Item 1372,Beverages,wh-nagpur,154.67,217.24,74,5.3,7,1
+SKU-1373,Beverages Item 1373,Beverages,WH-Nashik,73.62,94.27,752,13.5,21,6
+SKU-1374,Personal Item 1374,Personal Care,WH-Pune,255.71,365.53,11,0.8,3,6
+SKU-1375,Beverages Item 1375,Beverages,WH-Pune,106.57,170.04,27,2.8,5,7
+SKU-1376,Packaged Item 1376,Packaged Snacks, WH-Pune ,68.94,86.55,120,19.9,7,3
+SKU-1377,Personal Item 1377,Personal Care,WH-Mumbai,181.7,228.96,0,1.9,5,6
+SKU-1378,Beverages Item 1378,Beverages,WH-Pune,61.94,86.55,159,0.0,10,205
+SKU-1379,Personal Item 1379,Personal Care,wh-mumbai,124.11,209.85,209,24.0,10,6
+SKU-1380,Packaged Item 1380,Packaged Snacks,WH-Mumbai,120.68,187.57,0,2.0,3,3
+SKU-1381,Beverages Item 1381,Beverages, WH-Pune ,274.35,427.8,5,1.0,7,6
+SKU-1382,Personal Item 1382,Personal Care,WH-Nashik,173.47,243.02,0,8.0,7,5
+SKU-1383,Dairy Item 1383,Dairy & Chilled,WH-Pune,119.25,180.88,41,4.3,5,4
+SKU-1384,Home Item 1384,Home Staples,WH-Pune,224.38,274.88,1202,9.9,21,1
+SKU-1385,Personal Item 1385,Personal Care,WH-Nashik,344.69,530.15,746,19.5,14,5
+SKU-1386,Personal Item 1386,Personal Care,wh-mumbai,184.63,309.56,21,0.0,10,106
+SKU-1387,Packaged Item 1387,Packaged Snacks,WH-Nashik,122.46,186.91,221,10.4,10,1
+SKU-1388,Beverages Item 1388,Beverages,WH-Mumbai,45.43,75.27,98,8.5,7,1
+SKU-1389,Personal Item 1389,Personal Care,WH-Pune,54.66,86.47,230,1.9,21,3
+SKU-1390,Personal Item 1390,Personal Care,WH-Nashik,96.65,123.74,200,0.0,10,149
+SKU-1391,Home Item 1391,Home Staples, WH-Nashik ,76.93,128.57,0,3.8,10,0
+SKU-1392,Packaged Item 1392,Packaged Snacks,WH-Nashik,105.61,132.35,1519,8.0,14,6
+SKU-1393,Packaged Item 1393,Packaged Snacks,wh-pune,126.78,188.52,9,1.0,5,5
+SKU-1394,Personal Item 1394,Personal Care,WH-Mumbai,180.78,233.4,356,0.0,14,108
+SKU-1395,Packaged Item 1395,Packaged Snacks,WH-Mumbai,115.25,141.28,40,4.4,5,4
+SKU-1396,Home Item 1396,Home Staples, WH-Pune ,175.02,250.46,631,0.0,5,178
+SKU-1397,Home Item 1397,Home Staples,WH-Nagpur,127.53,174.4,164,0.7,5,3
+SKU-1398,Packaged Item 1398,Packaged Snacks,WH-Pune,27.62,40.41,69,6.5,21,6
+SKU-1399,Personal Item 1399,Personal Care,WH-Nagpur,60.07,90.62,208,7.4,14,6
+SKU-1400,Personal Item 1400,Personal Care,wh-mumbai,109.06,135.44,134,0.0,10,72
+SKU-1401,Beverages Item 1401,Beverages, WH-Pune ,49.04,62.84,1041,10.2,10,1
+SKU-1402,Home Item 1402,Home Staples,WH-Mumbai,190.56,285.71,25,13.2,7,3
+SKU-1403,Dairy Item 1403,Dairy & Chilled,WH-Nagpur,383.01,532.99,979,18.0,21,2
+SKU-1404,Personal Item 1404,Personal Care,WH-Nashik,303.1,480.29,325,23.8,7,7
+SKU-1405,Packaged Item 1405,Packaged Snacks,WH-Nashik,103.54,160.09,0,4.5,5,3
+SKU-1406,Home Item 1406,Home Staples, WH-Nashik ,371.68,610.6,108,9.3,5,2
+SKU-1407,Packaged Item 1407,Packaged Snacks,wh-nashik,135.84,212.76,104,22.0,10,7
+SKU-1408,Beverages Item 1408,Beverages,WH-Nashik,94.37,135.42,6528,54.6,10,2
+SKU-1409,Home Item 1409,Home Staples,WH-Pune,76.7,119.38,231,26.4,5,6
+SKU-1410,Beverages Item 1410,Beverages,WH-Mumbai,96.85,131.49,954,5.6,3,6
+SKU-1411,Packaged Item 1411,Packaged Snacks, WH-Pune ,90.82,124.71,0,2.6,14,6
+SKU-1412,Home Item 1412,Home Staples,WH-Nagpur,138.08,222.93,53,8.1,3,4
+SKU-1413,Home Item 1413,Home Staples,WH-Nagpur,137.06,197.81,138,16.2,10,6
+SKU-1414,Dairy Item 1414,Dairy & Chilled,wh-pune,121.79,197.2,114,8.1,21,5
+SKU-1415,Dairy Item 1415,Dairy & Chilled,WH-Nashik,168.63,275.07,0,7.9,7,1
+SKU-1416,Packaged Item 1416,Packaged Snacks, WH-Nagpur ,296.78,489.33,65,21.9,5,1
+SKU-1417,Packaged Item 1417,Packaged Snacks,WH-Pune,247.69,415.7,117,5.4,10,2
+SKU-1418,Packaged Item 1418,Packaged Snacks,WH-Mumbai,39.9,57.28,894,23.6,14,1
+SKU-1419,Personal Item 1419,Personal Care,WH-Nagpur,17.9,24.69,108,6.3,7,0
+SKU-1420,Personal Item 1420,Personal Care,WH-Pune,244.87,370.02,124,4.8,21,7
+SKU-1421,Personal Item 1421,Personal Care,wh-nashik,43.59,61.27,1063,7.3,3,2
+SKU-1422,Personal Item 1422,Personal Care,WH-Pune,102.66,156.1,2758,17.2,7,1
+SKU-1423,Beverages Item 1423,Beverages,WH-Nagpur,50.52,79.46,38,1.6,10,0
+SKU-1424,Packaged Item 1424,Packaged Snacks,WH-Nagpur,31.45,49.19,56,2.6,14,7
+SKU-1425,Beverages Item 1425,Beverages,WH-Nagpur,182.38,256.66,146,36.3,5,4
+SKU-1426,Dairy Item 1426,Dairy & Chilled, WH-Mumbai ,214.73,279.89,160,0.0,14,76
+SKU-1427,Packaged Item 1427,Packaged Snacks,WH-Nagpur,78.86,113.18,0,10.1,7,0
+SKU-1428,Home Item 1428,Home Staples,wh-nashik,17.4,22.47,135,10.4,5,3
+SKU-1429,Packaged Item 1429,Packaged Snacks,WH-Pune,80.67,134.32,32,8.1,3,5
+SKU-1430,Beverages Item 1430,Beverages,WH-Nashik,163.02,227.08,223,12.4,14,3
+SKU-1431,Beverages Item 1431,Beverages, WH-Pune ,40.08,51.99,2,0.0,5,90
+SKU-1432,Personal Item 1432,Personal Care,WH-Mumbai,139.42,171.87,974,9.7,5,2
+SKU-1433,Dairy Item 1433,Dairy & Chilled,WH-Pune,120.12,185.33,22,5.6,5,6
+SKU-1434,Beverages Item 1434,Beverages,WH-Pune,187.63,288.66,235,13.0,14,6
+SKU-1435,Beverages Item 1435,Beverages,wh-pune,132.91,184.79,7,1.8,10,6
+SKU-1436,Personal Item 1436,Personal Care, WH-Nashik ,58.57,73.56,0,10.2,10,7
+SKU-1437,Beverages Item 1437,Beverages,WH-Pune,298.1,424.74,262,2.5,5,2
+SKU-1438,Personal Item 1438,Personal Care,WH-Nashik,107.89,148.41,11,3.9,7,7
+SKU-1439,Personal Item 1439,Personal Care,WH-Pune,119.05,185.55,310,3.0,7,1
+SKU-1440,Beverages Item 1440,Beverages,WH-Pune,60.34,91.89,76,2.4,14,6
+SKU-1441,Beverages Item 1441,Beverages, WH-Mumbai ,87.14,122.2,0,21.0,14,3
+SKU-1442,Home Item 1442,Home Staples,wh-nashik,62.58,83.17,289,0.0,3,208
+SKU-1443,Packaged Item 1443,Packaged Snacks,WH-Pune,106.73,182.94,144,31.4,10,2
+SKU-1444,Packaged Item 1444,Packaged Snacks,WH-Mumbai,438.68,634.77,252,0.0,3,194
+SKU-1445,Personal Item 1445,Personal Care,WH-Nagpur,43.43,67.93,22,10.2,7,3
+SKU-1446,Home Item 1446,Home Staples, WH-Mumbai ,36.23,46.75,249,1.9,5,4
+SKU-1447,Home Item 1447,Home Staples,WH-Pune,366.27,535.78,0,5.6,5,2
+SKU-1448,Personal Item 1448,Personal Care,WH-Pune,103.86,128.14,168,19.2,5,6
+SKU-1449,Packaged Item 1449,Packaged Snacks,wh-nagpur,73.57,108.35,748,5.5,7,5
+SKU-1450,Beverages Item 1450,Beverages,WH-Pune,265.05,451.12,253,1.1,5,0
+SKU-1451,Personal Item 1451,Personal Care, WH-Nagpur ,77.15,108.94,211,0.0,10,138
+SKU-1452,Dairy Item 1452,Dairy & Chilled,WH-Mumbai,477.95,592.42,3817,22.4,7,1
+SKU-1453,Packaged Item 1453,Packaged Snacks,WH-Nagpur,202.04,249.62,2860,19.1,3,2
+SKU-1454,Home Item 1454,Home Staples,WH-Nashik,84.27,119.16,10,2.3,10,5
+SKU-1455,Beverages Item 1455,Beverages,WH-Nagpur,612.76,796.6,167,13.4,5,5
+SKU-1456,Packaged Item 1456,Packaged Snacks,wh-mumbai,77.15,95.02,33,3.0,7,2
+SKU-1457,Beverages Item 1457,Beverages,WH-Nashik,212.0,338.8,46,3.0,10,4
+SKU-1458,Packaged Item 1458,Packaged Snacks,WH-Mumbai,152.09,220.42,249,24.9,5,0
+SKU-1459,Beverages Item 1459,Beverages,WH-Mumbai,322.57,440.19,16,3.4,3,1
+SKU-1460,Beverages Item 1460,Beverages,WH-Mumbai,391.95,654.57,3,3.7,5,2
+SKU-1461,Beverages Item 1461,Beverages, WH-Nagpur ,124.46,159.07,70,0.0,21,168
+SKU-1462,Dairy Item 1462,Dairy & Chilled,WH-Nagpur,69.06,117.26,95,24.5,7,1
+SKU-1463,Personal Item 1463,Personal Care,wh-nashik,171.57,236.25,361,18.9,10,3
+SKU-1464,Dairy Item 1464,Dairy & Chilled,WH-Mumbai,73.09,121.64,226,11.8,7,5
+SKU-1465,Home Item 1465,Home Staples,WH-Mumbai,550.07,836.92,2477,16.6,5,5
+SKU-1466,Packaged Item 1466,Packaged Snacks, WH-Nashik ,134.61,219.87,36,2.0,7,2
+SKU-1467,Packaged Item 1467,Packaged Snacks,WH-Pune,92.39,158.17,105,7.4,10,2
+SKU-1468,Home Item 1468,Home Staples,WH-Pune,139.56,190.39,9,5.2,3,7
+SKU-1469,Beverages Item 1469,Beverages,WH-Mumbai,44.24,75.23,19,0.0,5,77
+SKU-1470,Home Item 1470,Home Staples,wh-pune,58.63,82.95,24,8.0,5,4
+SKU-1471,Beverages Item 1471,Beverages, WH-Pune ,298.96,422.36,24,0.0,7,98
+SKU-1472,Home Item 1472,Home Staples,WH-Pune,74.24,103.21,56,0.5,21,5
+SKU-1473,Beverages Item 1473,Beverages,WH-Pune,55.41,82.6,0,4.1,3,1
+SKU-1474,Home Item 1474,Home Staples,WH-Pune,181.72,235.7,26,2.8,7,0
+SKU-1475,Dairy Item 1475,Dairy & Chilled,WH-Nagpur,295.68,442.59,117,0.0,5,134
+SKU-1476,Home Item 1476,Home Staples, WH-Mumbai ,208.35,310.62,590,0.0,21,131
+SKU-1477,Beverages Item 1477,Beverages,wh-mumbai,256.48,410.61,48,7.6,3,4
+SKU-1478,Dairy Item 1478,Dairy & Chilled,WH-Nashik,68.88,112.74,0,7.5,7,0
+SKU-1479,Home Item 1479,Home Staples,WH-Pune,41.83,60.24,120,17.2,10,1
+SKU-1480,Dairy Item 1480,Dairy & Chilled,WH-Nagpur,374.65,513.71,27,2.0,10,1
+SKU-1481,Dairy Item 1481,Dairy & Chilled, WH-Nashik ,95.39,128.74,258,0.0,7,131
+SKU-1482,Personal Item 1482,Personal Care,WH-Pune,100.67,132.61,29,6.7,5,6
+SKU-1483,Packaged Item 1483,Packaged Snacks,WH-Mumbai,329.03,410.9,1291,10.9,5,7
+SKU-1484,Dairy Item 1484,Dairy & Chilled,wh-nagpur,184.41,256.56,205,92.7,5,4
+SKU-1485,Dairy Item 1485,Dairy & Chilled,WH-Nagpur,171.04,231.78,83,0.0,5,193
+SKU-1486,Home Item 1486,Home Staples, WH-Mumbai ,616.31,1049.7,108,6.1,7,3
+SKU-1487,Beverages Item 1487,Beverages,WH-Mumbai,74.99,112.4,2651,21.1,5,0
+SKU-1488,Packaged Item 1488,Packaged Snacks,WH-Pune,243.69,339.62,28,2.2,5,6
+SKU-1489,Home Item 1489,Home Staples,WH-Nagpur,126.82,191.53,21,0.4,10,5
+SKU-1490,Home Item 1490,Home Staples,WH-Pune,148.63,191.67,18,2.7,21,3
+SKU-1491,Packaged Item 1491,Packaged Snacks,wh-nagpur,382.36,551.37,13,5.0,7,6
+SKU-1492,Dairy Item 1492,Dairy & Chilled,WH-Mumbai,177.84,272.65,914,8.6,3,7
+SKU-1493,Packaged Item 1493,Packaged Snacks,WH-Mumbai,181.95,266.46,1344,11.5,3,4
+SKU-1494,Beverages Item 1494,Beverages,WH-Mumbai,271.61,385.93,3048,29.0,21,2
+SKU-1495,Packaged Item 1495,Packaged Snacks,WH-Pune,92.41,158.66,108,8.6,5,7
+SKU-1496,Packaged Item 1496,Packaged Snacks, WH-Pune ,64.75,107.5,898,8.3,3,2
+SKU-1497,Dairy Item 1497,Dairy & Chilled,WH-Pune,55.5,85.01,0,0.6,7,0
+SKU-1498,Beverages Item 1498,Beverages,wh-pune,27.81,41.85,25,0.4,7,2
+SKU-1499,Home Item 1499,Home Staples,WH-Nashik,568.02,869.26,85,9.6,7,3
+SKU-1500,Home Item 1500,Home Staples,WH-Mumbai,53.12,70.15,93,6.9,5,0
+SKU-1501,Personal Item 1501,Personal Care, WH-Pune ,102.93,145.91,153,21.9,3,5
+SKU-1502,Dairy Item 1502,Dairy & Chilled,WH-Nagpur,98.73,122.4,9,2.1,21,7
+SKU-1503,Packaged Item 1503,Packaged Snacks,WH-Nagpur,153.02,223.07,18,0.3,5,7
+SKU-1504,Personal Item 1504,Personal Care,WH-Nagpur,224.04,334.16,1035,7.2,10,4
+SKU-1505,Personal Item 1505,Personal Care,wh-nagpur,231.68,309.03,80,3.3,10,0
+SKU-1506,Beverages Item 1506,Beverages, WH-Pune ,78.47,133.56,5,0.6,7,5
+SKU-1507,Home Item 1507,Home Staples,WH-Mumbai,107.2,179.53,50,15.5,5,7
+SKU-1508,Personal Item 1508,Personal Care,WH-Nashik,150.2,237.48,5,1.4,5,0
+SKU-1509,Home Item 1509,Home Staples,WH-Nashik,100.83,149.9,144,11.2,7,1
+SKU-1510,Personal Item 1510,Personal Care,WH-Pune,405.66,671.36,67,4.0,14,1
+SKU-1511,Dairy Item 1511,Dairy & Chilled, WH-Nashik ,175.6,225.7,123,2.3,21,0
+SKU-1512,Packaged Item 1512,Packaged Snacks,wh-pune,210.85,340.58,30,5.7,3,7
+SKU-1513,Home Item 1513,Home Staples,WH-Pune,199.77,256.19,193,19.4,5,6
+SKU-1514,Home Item 1514,Home Staples,WH-Mumbai,292.98,473.78,574,6.0,21,2
+SKU-1515,Beverages Item 1515,Beverages,WH-Mumbai,139.18,188.99,90,16.7,10,1
+SKU-1516,Beverages Item 1516,Beverages, WH-Mumbai ,45.94,76.19,62,1.6,14,6
+SKU-1517,Packaged Item 1517,Packaged Snacks,WH-Pune,163.98,277.46,2161,17.8,5,6
+SKU-1518,Personal Item 1518,Personal Care,WH-Nagpur,74.55,96.5,5,0.0,7,131
+SKU-1519,Home Item 1519,Home Staples,wh-pune,81.74,118.63,92,13.6,10,5
+SKU-1520,Beverages Item 1520,Beverages,WH-Pune,188.63,322.65,1724,10.0,10,3
+SKU-1521,Dairy Item 1521,Dairy & Chilled, WH-Nagpur ,307.57,449.58,415,31.8,7,1
+SKU-1522,Packaged Item 1522,Packaged Snacks,WH-Nagpur,123.46,203.93,30,5.9,3,0
+SKU-1523,Home Item 1523,Home Staples,WH-Nagpur,153.18,231.97,0,0.8,7,2
+SKU-1524,Personal Item 1524,Personal Care,WH-Nashik,435.57,613.14,20,0.2,5,3
+SKU-1525,Personal Item 1525,Personal Care,WH-Nashik,145.56,198.38,335,21.0,7,5
+SKU-1526,Packaged Item 1526,Packaged Snacks,wh-mumbai,855.14,1130.16,0,8.9,21,6
+SKU-1527,Packaged Item 1527,Packaged Snacks,WH-Pune,185.7,297.29,124,17.9,5,5
+SKU-1528,Packaged Item 1528,Packaged Snacks,WH-Mumbai,32.44,45.85,11,3.2,14,7
+SKU-1529,Beverages Item 1529,Beverages,WH-Mumbai,213.79,315.48,50,5.1,5,1
+SKU-1530,Home Item 1530,Home Staples,WH-Pune,161.72,237.11,5,0.4,10,5
+SKU-1531,Personal Item 1531,Personal Care, WH-Nashik ,319.68,482.28,310,39.1,21,5
+SKU-1532,Home Item 1532,Home Staples,WH-Mumbai,201.32,332.74,103,13.2,3,2
+SKU-1533,Home Item 1533,Home Staples,wh-pune,109.53,187.34,25,32.5,3,7
+SKU-1534,Dairy Item 1534,Dairy & Chilled,WH-Pune,48.51,69.07,602,3.7,7,7
+SKU-1535,Personal Item 1535,Personal Care,WH-Nashik,103.88,169.71,0,11.3,3,6
+SKU-1536,Home Item 1536,Home Staples, WH-Pune ,64.21,102.88,222,13.6,10,2
+SKU-1537,Personal Item 1537,Personal Care,WH-Nagpur,78.62,118.46,47,4.6,14,2
+SKU-1538,Beverages Item 1538,Beverages,WH-Mumbai,188.94,320.82,372,22.6,7,0
+SKU-1539,Packaged Item 1539,Packaged Snacks,WH-Mumbai,425.14,561.29,3378,35.3,5,5
+SKU-1540,Beverages Item 1540,Beverages,wh-mumbai,163.37,208.24,100,25.9,7,5
+SKU-1541,Home Item 1541,Home Staples, WH-Nashik ,49.56,81.62,356,0.0,10,163
+SKU-1542,Dairy Item 1542,Dairy & Chilled,WH-Pune,169.6,244.15,5,3.9,3,5
+SKU-1543,Beverages Item 1543,Beverages,WH-Nashik,298.11,489.94,751,4.0,7,4
+SKU-1544,Personal Item 1544,Personal Care,WH-Mumbai,76.91,128.17,757,39.7,7,2
+SKU-1545,Dairy Item 1545,Dairy & Chilled,WH-Pune,109.89,137.5,256,0.1,7,3
+SKU-1546,Packaged Item 1546,Packaged Snacks, WH-Nagpur ,122.86,204.16,119,15.1,5,7
+SKU-1547,Beverages Item 1547,Beverages,wh-nashik,67.45,97.41,192,14.7,10,1
+SKU-1548,Personal Item 1548,Personal Care,WH-Nashik,197.59,291.49,14,11.7,3,7
+SKU-1549,Dairy Item 1549,Dairy & Chilled,WH-Nagpur,110.97,170.15,107,55.4,5,6
+SKU-1550,Personal Item 1550,Personal Care,WH-Nagpur,166.44,280.15,643,4.5,14,3
+SKU-1551,Dairy Item 1551,Dairy & Chilled, WH-Nashik ,62.45,76.79,122,5.0,10,6
+SKU-1552,Home Item 1552,Home Staples,WH-Nashik,87.52,127.64,11,0.0,3,66
+SKU-1553,Dairy Item 1553,Dairy & Chilled,WH-Nashik,208.89,326.67,1226,7.0,5,0
+SKU-1554,Dairy Item 1554,Dairy & Chilled,wh-nashik,91.87,145.28,31,3.6,5,6
+SKU-1555,Home Item 1555,Home Staples,WH-Mumbai,443.73,695.0,499,0.0,5,85
+SKU-1556,Packaged Item 1556,Packaged Snacks, WH-Nashik ,90.04,115.9,183,21.6,5,3
+SKU-1557,Beverages Item 1557,Beverages,WH-Pune,143.81,196.98,128,32.9,3,5
+SKU-1558,Beverages Item 1558,Beverages,WH-Nagpur,244.56,342.23,404,2.5,7,7
+SKU-1559,Personal Item 1559,Personal Care,WH-Nagpur,41.94,68.04,0,5.6,10,4
+SKU-1560,Dairy Item 1560,Dairy & Chilled,WH-Pune,32.44,44.1,45,31.7,7,0
+SKU-1561,Personal Item 1561,Personal Care,wh-nashik,38.7,51.29,27,0.0,10,125
+SKU-1562,Beverages Item 1562,Beverages,WH-Pune,313.23,532.09,1,1.2,3,3
+SKU-1563,Beverages Item 1563,Beverages,WH-Pune,80.33,98.36,337,2.1,21,0
+SKU-1564,Beverages Item 1564,Beverages,WH-Nashik,827.7,1422.74,1828,10.9,14,4
+SKU-1565,Packaged Item 1565,Packaged Snacks,WH-Pune,79.58,124.02,47,2.0,14,4
+SKU-1566,Dairy Item 1566,Dairy & Chilled, WH-Nashik ,139.55,228.06,1444,41.3,14,4
+SKU-1567,Packaged Item 1567,Packaged Snacks,WH-Nashik,386.29,528.18,306,0.0,21,131
+SKU-1568,Packaged Item 1568,Packaged Snacks,wh-mumbai,547.07,671.34,147,8.4,7,4
+SKU-1569,Home Item 1569,Home Staples,WH-Pune,570.28,906.14,47,3.4,5,4
+SKU-1570,Packaged Item 1570,Packaged Snacks,WH-Pune,300.75,492.35,27,0.0,7,69
+SKU-1571,Dairy Item 1571,Dairy & Chilled, WH-Mumbai ,261.92,416.52,2286,13.0,10,5
+SKU-1572,Personal Item 1572,Personal Care,WH-Nagpur,189.5,244.73,214,16.7,10,7
+SKU-1573,Packaged Item 1573,Packaged Snacks,WH-Mumbai,217.84,347.83,1762,16.8,7,2
+SKU-1574,Dairy Item 1574,Dairy & Chilled,WH-Pune,80.37,128.95,1535,10.3,3,0
+SKU-1575,Home Item 1575,Home Staples,wh-mumbai,65.78,101.91,289,28.2,5,4
+SKU-1576,Home Item 1576,Home Staples, WH-Mumbai ,121.2,194.29,60,0.0,21,99
+SKU-1577,Beverages Item 1577,Beverages,WH-Nashik,106.95,175.71,2255,17.0,7,3
+SKU-1578,Home Item 1578,Home Staples,WH-Pune,86.49,132.05,19,0.7,7,0
+SKU-1579,Packaged Item 1579,Packaged Snacks,WH-Nashik,204.85,258.99,223,0.1,5,6
+SKU-1580,Packaged Item 1580,Packaged Snacks,WH-Mumbai,248.76,364.14,626,0.0,5,86
+SKU-1581,Packaged Item 1581,Packaged Snacks, WH-Nagpur ,129.84,163.45,359,13.1,14,7
+SKU-1582,Home Item 1582,Home Staples,wh-pune,368.02,523.98,810,6.4,10,1
+SKU-1583,Packaged Item 1583,Packaged Snacks,WH-Mumbai,51.61,73.47,930,6.2,10,0
+SKU-1584,Packaged Item 1584,Packaged Snacks,WH-Nagpur,105.08,131.67,4647,25.9,7,0
+SKU-1585,Dairy Item 1585,Dairy & Chilled,WH-Pune,70.98,98.98,400,27.1,7,0
+SKU-1586,Beverages Item 1586,Beverages, WH-Nagpur ,29.97,38.23,0,28.8,5,2
+SKU-1587,Beverages Item 1587,Beverages,WH-Nashik,114.2,185.47,99,4.5,10,2
+SKU-1588,Beverages Item 1588,Beverages,WH-Pune,110.91,187.86,200,14.1,7,3
+SKU-1589,Beverages Item 1589,Beverages,wh-pune,378.07,474.92,34,3.8,7,1
+SKU-1590,Beverages Item 1590,Beverages,WH-Nashik,195.02,331.06,292,2.5,7,0
+SKU-1591,Beverages Item 1591,Beverages, WH-Pune ,56.37,83.5,100,2.4,21,0
+SKU-1592,Dairy Item 1592,Dairy & Chilled,WH-Mumbai,488.12,668.62,25,5.0,3,0
+SKU-1593,Beverages Item 1593,Beverages,WH-Pune,303.62,382.08,30,6.7,14,0
+SKU-1594,Packaged Item 1594,Packaged Snacks,WH-Mumbai,188.02,276.45,3043,21.3,5,2
+SKU-1595,Home Item 1595,Home Staples,WH-Pune,102.53,165.82,18,0.0,7,201
+SKU-1596,Packaged Item 1596,Packaged Snacks,wh-nagpur,59.17,93.11,18,15.9,3,5
+SKU-1597,Personal Item 1597,Personal Care,WH-Nagpur,91.91,114.44,88,9.1,5,3
+SKU-1598,Beverages Item 1598,Beverages,WH-Nagpur,274.94,345.45,441,4.1,7,6
+SKU-1599,Beverages Item 1599,Beverages,WH-Nashik,499.42,709.89,65,8.1,3,4
+SKU-1600,Beverages Item 1600,Beverages,WH-Pune,386.62,528.76,24,4.3,7,1
